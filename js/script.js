@@ -3,7 +3,7 @@ const $A = (selector) => document.querySelectorAll(selector);
 
 let currentProductQuantity = 75;
 
-fetch("../db.json")
+fetch("https://raw.githubusercontent.com/mecener/luck/refs/heads/master/db.json")
 	.then((response) => response.json())
 	.then((response) => {
 		const data = response;
