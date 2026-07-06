@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ru">
+	<head>
+		<meta charset="utf-8">
+		<meta http-equiv="X-UA-Compatible" content="IE-edge">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>Luck</title>
+		<link rel="stylesheet" href="css/reset.css">
+		<link rel="stylesheet" href="css/style.css">
+	</head>
+	<body>
+		<div class="wrapper">
+			<div class="search input">
+				<div class="input-container">
+					<input type="text">
+				</div>
+				<div class="input-button-container">
+					<button>
+						<img src="assets/icons/search.svg">
+					</button>
+				</div>
+			</div>
+			<div class="product-list"></div>
+			<div class="modals">
+				<div class="modal modal-tech-card modal--hidden">
+					<div class="modal__body">
+						<div class="modal__content">
+							<div class="modal-tech-card__name"></div>
+							<div class="modal-tech-card-quantity">
+								<div class="modal-tech-card-quantity__label">Количество продукта</div>
+								<div class="modal-tech-card-quantity__row">
+									<div class="modal-tech-card-quantity__variants">
+										<div class="modal-tech-card-quantity-variant">50</div>
+										<div class="modal-tech-card-quantity-variant _active">75</div>
+										<div class="modal-tech-card-quantity-variant">90</div>
+										<div class="modal-tech-card-quantity-variant">100</div>
+									</div>
+									<div class="modal-tech-card-quantity__input">
+										<input type="number" value="75">
+									</div>
+								</div>
+							</div>
+							<table>
+								<tr>
+									<th>Сырьё</th>
+									<th>Количество</th>
+								</tr>
+							</table>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<script src="js/script.js"></script>
+	</body>
+</html>

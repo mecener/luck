@@ -1,0 +1,150 @@
+* {
+	font-family: monospace;
+}
+
+.wrapper {
+	padding: 20px;
+	height: 100%;
+	background-color: black;
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+}
+
+.input {
+	padding: 3px;
+	border: 1px solid blue;
+	display: flex;
+	gap: 2px;
+}
+
+.input-container {
+	flex: 1 1 auto;
+}
+
+input {
+	border: 1px solid blue;
+	background-color: black;
+	height: 40px;
+	width: 100%;
+	color: white;
+	padding: 0 10px;
+}
+
+input:focus {
+	outline: 1px solid #7171ec;
+}
+
+.input-button-container {
+	flex: 0 0 40px;
+}
+
+.input-button-container button {
+	background-color: blue;
+	height: 100%;
+	aspect-ratio: 1 / 1;
+}
+
+.product-list {
+	border: 1px solid blue;
+	padding: 2px;
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+}
+
+.product {
+	color: white;
+	border: 1px solid blue;
+	padding: 10px;
+}
+
+.modal {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	overflow: auto;
+	opacity: 1;
+	visibility: visible;
+	transition: 199ms;
+	background-color: rgba(0, 0, 0, 0.5);
+	backdrop-filter: blur(3px);
+	color: #fff;
+}
+
+.modal--hidden {
+	opacity: 0;
+	visibility: hidden;
+}
+
+.modal__body {
+	min-height: 100%;
+	padding: 30px;
+}
+
+.modal-tech-card__name {
+	color: #fff;
+}
+
+.modal-tech-card-quantity {
+	margin: 12px 0 0 0;
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+}
+
+.modal-tech-card-quantity__label {
+	opacity: 0.5;
+}
+
+.modal-tech-card-quantity__row {
+	display: flex;
+	gap: 8px;
+}
+
+.modal-tech-card-quantity__variants {
+	display: flex;
+	gap: 4px;
+}
+
+.modal-tech-card-quantity-variant {
+	width: 40px;
+	aspect-ratio: 1/1;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	border: 1px solid blue;
+	background-color: rgba(0, 0, 255, 0.25);
+}
+
+.modal-tech-card-quantity-variant._active {
+	background-color: blue;
+}
+
+.modal-tech-card-quantity__input input {
+	text-align: center;
+}
+
+.modal-tech-card table {
+	margin: 20px 0 0 0;
+	width: 100%;
+}
+
+.modal-tech-card table tr th:first-child, .modal-tech-card table tr td:first-child {
+	width: 100%;
+}
+
+td, th {
+	padding: 8px;
+}
+
+th {
+	background-color: rgba(255, 255, 255, 0.25);
+}
+
+table, td, th {
+	border: 1px solid white;
+	border-collapse: collapse;
+}
